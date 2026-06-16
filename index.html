@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dra. Bianca Furlan Fernandes | Pediatra e Gastropediatra em Campinas</title>
+  <meta name="description" content="Pediatra e Gastropediatra em Campinas. Dra. Bianca Furlan Fernandes — especialista em Gastroenterologia, Hepatologia e Nutrologia Pediátrica. Formação USP. ⭐ 5.0 com 543 avaliações. Agende pelo WhatsApp.">
+  <meta name="keywords" content="pediatra campinas, gastropediatra campinas, gastroenterologia pediatrica campinas, pediatra vila itapura, dra bianca furlan fernandes, nutrologia pediatrica, hepatologia pediatrica, consultoria sono infantil campinas">
+  <meta property="og:title" content="Dra. Bianca Furlan Fernandes | Pediatra e Gastropediatra em Campinas">
+  <meta property="og:description" content="Especialista em Gastroenterologia, Hepatologia e Nutrologia Pediátrica. Formação USP. 543 avaliações ⭐ 5.0. Campinas-SP.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <style>
+    /* =============================================
+       DESIGN TOKENS
+    ============================================= */
+    :root {
+      --clr-primary: #4A90D9;
+      --clr-primary-dark: #2C6FAD;
+      --clr-primary-50: #EBF4FF;
+      --clr-primary-100: #DBEAFE;
+      --clr-accent: #6BAE9E;
+      --clr-accent-50: #EDFAF6;
+      --clr-white: #FFFFFF;
+      --clr-off-white: #FAFBFC;
+      --clr-surface: #F8FAFC;
+      --clr-border: #E2E8F0;
+      --clr-muted: #94A3B8;
+      --clr-body: #475569;
+      --clr-heading: #1E293B;
+      --clr-star: #F59E0B;
+      --clr-whatsapp: #25D366;
+      --font-serif: 'Playfair Display', serif;
+      --font-sans: 'Inter', sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-xl: 40px;
+      --shadow-sm: 0 1px 4px rgba(30,41,59,0.06);
+      --shadow-md: 0 4px 16px rgba(30,41,59,0.08);
+      --shadow-lg: 0 8px 32px rgba(30,41,59,0.10);
+      --transition: all 0.3s ease;
+      --section-py: 96px;
+      --container-max: 1200px;
+      --container-px: 24px;
+    }
+
+    /* =============================================
+       RESET & BASE
+    ============================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--clr-body);
+      background: var(--clr-white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* =============================================
+       CONTAINER
+    ============================================= */
+    .container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 var(--container-px);
+    }
+
+    /* =============================================
+       TYPOGRAPHY HELPERS
+    ============================================= */
+    .eyebrow {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--clr-primary);
+      background: var(--clr-primary-50);
+      padding: 4px 12px;
+      border-radius: var(--radius-xl);
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 700;
+      color: var(--clr-heading);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      font-size: 1.0625rem;
+      color: var(--clr-body);
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    /* =============================================
+       BUTTONS
+    ============================================= */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--clr-whatsapp);
+      color: var(--clr-white);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary:hover {
+      background: #1ebe5a;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--clr-primary);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--clr-primary);
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-outline:hover {
+      background: var(--clr-primary-50);
+      transform: translateY(-2px);
+    }
+
+    .btn-nav-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--clr-whatsapp);
+      color: var(--clr-white);
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .btn-nav-whatsapp:hover {
+      background: #1ebe5a;
+      transform: translateY(-1px);
+    }
+
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--clr-white);
+      color: var(--clr-primary-dark);
+      font-family: var(--font-sans);
+      font-size: 1.125rem;
+      font-weight: 700;
+      padding: 18px 40px;
+      border-radius: var(--radius-sm);
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-cta:hover {
+      background: var(--clr-primary-50);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* =============================================
+       SITE HEADER
+    ============================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--clr-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      height: 72px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .logo strong {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--clr-heading);
+      line-height: 1;
+    }
+
+    .logo small {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--clr-muted);
+      letter-spacing: 0.04em;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links li a {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--clr-body);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .nav-links li a:hover {
+      color: var(--clr-primary);
+      background: var(--clr-primary-50);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--clr-heading);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .menu-toggle:hover {
+      background: var(--clr-surface);
+    }
+
+    /* Mobile Nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 72px;
+      left: 0;
+      right: 0;
+      background: var(--clr-white);
+      border-bottom: 1px solid var(--clr-border);
+      box-shadow: var(--shadow-md);
+      padding: 16px 24px 24px;
+      z-index: 99;
+    }
+
+    .mobile-nav.open {
+      display: block;
+    }
+
+    .mobile-nav .nav-links {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      margin-bottom: 16px;
+    }
+
+    .mobile-nav .nav-links li {
+      width: 100%;
+    }
+
+    .mobile-nav .nav-links li a {
+      display: block;
+      padding: 12px 16px;
+    }
+
+    .mobile-nav .btn-nav-whatsapp {
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* =============================================
+       HERO
+    ============================================= */
+    #hero.section-hero {
+      background: linear-gradient(135deg, var(--clr-off-white) 0%, var(--clr-primary-50) 100%);
+      padding: var(--section-py) 0;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--clr-white);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-xl);
+      padding: 8px 16px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--clr-heading);
+      box-shadow: var(--shadow-sm);
+      width: fit-content;
+    }
+
+    .hero-badge .stars {
+      color: var(--clr-star);
+      flex-shrink: 0;
+    }
+
+    h1.hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      color: var(--clr-heading);
+      line-height: 1.15;
+    }
+
+    p.hero-subtitle {
+      font-size: 1.125rem;
+      color: var(--clr-body);
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-proof {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--clr-muted);
+    }
+
+    .hero-proof::before {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 2px;
+      background: var(--clr-accent);
+      border-radius: 2px;
+    }
+
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .doctor-photo-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+    }
+
+    .doctor-photo-wrapper::before {
+      content: '';
+      position: absolute;
+      inset: -16px;
+      background: linear-gradient(135deg, var(--clr-primary-100), var(--clr-accent-50));
+      border-radius: var(--radius-lg);
+      z-index: 0;
+    }
+
+    img.doctor-photo {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      object-fit: cover;
+    }
+
+    /* =============================================
+       SOBRE
+    ============================================= */
+    #sobre.section-sobre {
+      padding: var(--section-py) 0;
+      background: var(--clr-white);
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+
+    .sobre-visual {
+      position: relative;
+    }
+
+    .sobre-gallery {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      grid-template-rows: 1fr;
+      gap: 10px;
+      height: 460px;
+    }
+
+    .gallery-main {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .gallery-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-side {
+      display: grid;
+      grid-template-rows: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .gallery-side img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: var(--radius-md);
+    }
+
+    .credencial-float {
+      position: absolute;
+      bottom: 24px;
+      right: -16px;
+      background: var(--clr-white);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 210px;
+      z-index: 2;
+    }
+
+    .credencial-float svg {
+      flex-shrink: 0;
+      color: var(--clr-primary);
+    }
+
+    .credencial-float strong {
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--clr-primary);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .credencial-float p {
+      font-size: 0.75rem;
+      color: var(--clr-muted);
+      line-height: 1.3;
+      margin: 0;
+    }
+
+    .sobre-content {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    p.sobre-bio {
+      font-size: 1rem;
+      color: var(--clr-body);
+      line-height: 1.75;
+    }
+
+    ul.credenciais-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    li.credencial-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .cred-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      background: var(--clr-accent);
+      color: var(--clr-white);
+      border-radius: 50%;
+      font-size: 0.7rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .cred-text {
+      font-size: 0.9375rem;
+      color: var(--clr-body);
+      line-height: 1.5;
+    }
+
+    .hospitais-section {
+      margin-top: 4px;
+    }
+
+    .hospitais-section h3 {
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--clr-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+    }
+
+    .hospital-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    span.hospital-tag {
+      display: inline-flex;
+      align-items: center;
+      background: var(--clr-primary-50);
+      color: var(--clr-primary-dark);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--clr-primary-100);
+    }
+
+    /* =============================================
+       ESPECIALIDADES
+    ============================================= */
+    #especialidades.section-especialidades {
+      padding: var(--section-py) 0;
+      background: var(--clr-surface);
+    }
+
+    .especialidades-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 24px;
+    }
+
+    .card-especialidade:nth-child(1),
+    .card-especialidade:nth-child(2),
+    .card-especialidade:nth-child(3) { grid-column: span 2; }
+    .card-especialidade:nth-child(4) { grid-column: 2 / 4; }
+    .card-especialidade:nth-child(5) { grid-column: 4 / 6; }
+
+    article.card-especialidade {
+      background: var(--clr-white);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    article.card-especialidade:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--clr-primary-100);
+    }
+
+    .card-icon {
+      width: 52px;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--clr-primary-50);
+      border-radius: var(--radius-md);
+      color: var(--clr-primary);
+      flex-shrink: 0;
+    }
+    .card-icon svg { width: 24px; height: 24px; }
+
+    h3.card-title {
+      font-family: var(--font-serif);
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--clr-heading);
+    }
+
+    p.card-desc {
+      font-size: 0.9rem;
+      color: var(--clr-body);
+      line-height: 1.65;
+      flex: 1;
+    }
+
+    span.card-tag {
+      display: inline-flex;
+      align-items: center;
+      background: var(--clr-accent-50);
+      color: var(--clr-accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: var(--radius-xl);
+      width: fit-content;
+    }
+
+    /* =============================================
+       QUEIXAS
+    ============================================= */
+    #queixas.section-queixas {
+      padding: var(--section-py) 0;
+      background: var(--clr-white);
+    }
+
+    .queixas-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .queixa-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 24px 16px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .queixa-item:hover {
+      background: var(--clr-primary-50);
+      border-color: var(--clr-primary-100);
+      transform: translateY(-2px);
+    }
+
+    .queixa-icon {
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--clr-primary-50);
+      border-radius: 50%;
+      color: var(--clr-primary);
+      flex-shrink: 0;
+    }
+    .queixa-icon svg { width: 20px; height: 20px; }
+
+    span.queixa-label {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--clr-heading);
+      line-height: 1.4;
+    }
+
+    /* =============================================
+       CONSULTA
+    ============================================= */
+    #consulta.section-consulta {
+      padding: var(--section-py) 0;
+      background: var(--clr-surface);
+    }
+
+    .steps-flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+
+    .steps-flow::before {
+      content: '';
+      position: absolute;
+      top: 28px;
+      left: calc(12.5% + 12px);
+      right: calc(12.5% + 12px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--clr-primary-100), var(--clr-accent));
+      z-index: 0;
+    }
+
+    .step {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .step-num {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      background: var(--clr-primary);
+      color: var(--clr-white);
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 50%;
+      margin-bottom: 4px;
+      box-shadow: 0 4px 12px rgba(74, 144, 217, 0.3);
+    }
+
+    .step-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--clr-heading);
+      margin-bottom: 8px;
+    }
+
+    .step-body p {
+      font-size: 0.9rem;
+      color: var(--clr-body);
+      line-height: 1.65;
+    }
+
+    /* =============================================
+       DIFERENCIAIS
+    ============================================= */
+    #diferenciais.section-diferenciais {
+      padding: var(--section-py) 0;
+      background: linear-gradient(135deg, var(--clr-primary-50) 0%, var(--clr-accent-50) 100%);
+    }
+
+    .diferenciais-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    article.card-diferencial {
+      background: var(--clr-white);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    article.card-diferencial:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .dif-icon {
+      width: 52px;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--clr-primary-50);
+      border-radius: var(--radius-md);
+      color: var(--clr-primary);
+      flex-shrink: 0;
+    }
+    .dif-icon svg { width: 24px; height: 24px; }
+
+    article.card-diferencial h3 {
+      font-family: var(--font-serif);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--clr-heading);
+    }
+
+    article.card-diferencial p {
+      font-size: 0.9rem;
+      color: var(--clr-body);
+      line-height: 1.65;
+    }
+
+    /* =============================================
+       AVALIACOES
+    ============================================= */
+    #avaliacoes.section-avaliacoes {
+      padding: var(--section-py) 0;
+      background: var(--clr-white);
+    }
+
+    .avaliacoes-top {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .rating-overview {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    span.rating-score {
+      font-family: var(--font-serif);
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--clr-heading);
+      line-height: 1;
+    }
+
+    .rating-stars {
+      font-size: 1.5rem;
+      color: var(--clr-star);
+      line-height: 1;
+    }
+
+    p.rating-label {
+      font-size: 0.9rem;
+      color: var(--clr-muted);
+      margin-top: 4px;
+    }
+
+    .google-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .google-badge .g-blue { color: #4285F4; }
+    .google-badge .g-red { color: #EA4335; }
+    .google-badge .g-yellow { color: #FBBC05; }
+    .google-badge .g-green { color: #34A853; }
+
+    .avaliacoes-intro {
+      text-align: center;
+      font-size: 1.0625rem;
+      color: var(--clr-body);
+      margin-bottom: 48px;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .testimonial-item {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--clr-border);
+      transition: var(--transition);
+    }
+
+    .testimonial-item:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .testimonial-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* =============================================
+       FAQ
+    ============================================= */
+    #faq.section-faq {
+      padding: var(--section-py) 0;
+      background: var(--clr-surface);
+    }
+
+    .faq-wrap {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 72px;
+      align-items: start;
+    }
+
+    .faq-intro h2.section-title {
+      margin-bottom: 12px;
+    }
+
+    .faq-intro p {
+      font-size: 1rem;
+      color: var(--clr-body);
+      line-height: 1.65;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--clr-white);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    button.faq-q {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      cursor: pointer;
+      text-align: left;
+      transition: var(--transition);
+    }
+
+    button.faq-q:hover {
+      background: var(--clr-primary-50);
+    }
+
+    button.faq-q span:first-child {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--clr-heading);
+      line-height: 1.4;
+    }
+
+    span.faq-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      background: var(--clr-primary-50);
+      color: var(--clr-primary);
+      font-size: 1.25rem;
+      font-weight: 400;
+      border-radius: 50%;
+      flex-shrink: 0;
+      transition: var(--transition);
+    }
+
+    .faq-item.open span.faq-toggle {
+      transform: rotate(45deg);
+      background: var(--clr-primary);
+      color: var(--clr-white);
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 24px 20px;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    .faq-a p {
+      font-size: 0.9375rem;
+      color: var(--clr-body);
+      line-height: 1.7;
+    }
+
+    /* =============================================
+       CTA FINAL
+    ============================================= */
+    #cta.section-cta {
+      padding: var(--section-py) 0;
+      background: linear-gradient(135deg, var(--clr-primary-dark) 0%, var(--clr-primary) 100%);
+    }
+
+    .cta-box {
+      text-align: center;
+    }
+
+    h2.cta-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 700;
+      color: var(--clr-white);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    p.cta-sub {
+      font-size: 1.0625rem;
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 520px;
+      margin: 0 auto 32px;
+      line-height: 1.65;
+    }
+
+    .cta-details {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+    }
+
+    span.cta-address,
+    span.cta-phone {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* =============================================
+       FOOTER
+    ============================================= */
+    footer.site-footer {
+      background: var(--clr-heading);
+      color: var(--clr-white);
+    }
+
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      padding: 56px 0 48px;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-logo {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--clr-white);
+      margin-bottom: 4px;
+    }
+
+    .footer-brand p {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.6);
+      line-height: 1.5;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.5);
+      margin-bottom: 16px;
+    }
+
+    .footer-col address {
+      font-style: normal;
+    }
+
+    .footer-col address p,
+    .footer-col address a {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.8;
+    }
+
+    .footer-col ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-col ul li a {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.7);
+      transition: var(--transition);
+    }
+
+    .footer-col ul li a:hover {
+      color: var(--clr-white);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 20px 0;
+    }
+
+    .footer-bottom p {
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.4);
+      text-align: center;
+    }
+
+    /* =============================================
+       FLOATING WHATSAPP
+    ============================================= */
+    div.btn-whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999;
+    }
+
+    div.btn-whatsapp-float a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--clr-whatsapp);
+      color: var(--clr-white);
+      font-family: var(--font-sans);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      padding: 14px 20px;
+      border-radius: var(--radius-xl);
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      transition: var(--transition);
+    }
+
+    div.btn-whatsapp-float a:hover {
+      background: #1ebe5a;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(37, 211, 102, 0.5);
+    }
+
+    /* =============================================
+       RESPONSIVE
+    ============================================= */
+    @media (max-width: 1024px) {
+      .hero-inner {
+        gap: 40px;
+      }
+
+      .sobre-grid {
+        gap: 40px;
+      }
+
+      .especialidades-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .card-especialidade:nth-child(1),
+      .card-especialidade:nth-child(2),
+      .card-especialidade:nth-child(3),
+      .card-especialidade:nth-child(4),
+      .card-especialidade:nth-child(5) {
+        grid-column: auto;
+      }
+
+      .diferenciais-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps-flow {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps-flow::before {
+        display: none;
+      }
+
+      .faq-wrap {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+
+      .footer-brand {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --section-py: 64px;
+      }
+
+      .nav-links,
+      .btn-nav-whatsapp {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-proof {
+        justify-content: center;
+      }
+
+      .hero-visual {
+        order: -1;
+      }
+
+      .doctor-photo-wrapper {
+        max-width: 320px;
+        margin: 0 auto;
+      }
+
+      .sobre-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .credencial-float {
+        position: static;
+        margin-top: 16px;
+        right: auto;
+        bottom: auto;
+      }
+
+      .sobre-gallery {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+
+      .gallery-main {
+        aspect-ratio: 4/3;
+      }
+
+      .gallery-side {
+        grid-template-rows: 1fr;
+        grid-template-columns: repeat(3, 1fr);
+        height: 90px;
+      }
+
+      .queixas-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .especialidades-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .diferenciais-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .steps-flow {
+        grid-template-columns: 1fr;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .avaliacoes-top {
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 40px 0 32px;
+      }
+
+      .footer-brand {
+        grid-column: auto;
+      }
+
+      .cta-details {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      div.btn-whatsapp-float {
+        bottom: 20px;
+        right: 16px;
+      }
+
+      div.btn-whatsapp-float a span {
+        display: none;
+      }
+
+      div.btn-whatsapp-float a {
+        padding: 14px;
+        border-radius: 50%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .queixas-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .hero-actions a {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =============================================
+       SITE HEADER
+  ============================================= -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#hero" class="logo">
+          <strong>Dra. Bianca</strong>
+          <small>Pediatra · Gastropediatra</small>
+        </a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#especialidades">Especialidades</a></li>
+            <li><a href="#consulta">Consulta</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a class="btn-nav-whatsapp" href="https://wa.me/5519989185871?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Bianca." target="_blank" rel="noopener">Agendar Consulta</a>
+          <button class="menu-toggle" aria-label="Menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Menu mobile">
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#especialidades">Especialidades</a></li>
+      <li><a href="#consulta">Consulta</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn-nav-whatsapp" href="https://wa.me/5519989185871?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Bianca." target="_blank" rel="noopener">Agendar Consulta</a>
+  </div>
+
+  <!-- =============================================
+       HERO
+  ============================================= -->
+  <section id="hero" class="section-hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <svg class="stars" viewBox="0 0 24 24" fill="currentColor" stroke="none" width="16" height="16"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span>5.0 · 543 avaliações no Google</span>
+          </div>
+          <h1 class="hero-title">Pediatria e Gastropediatria com o cuidado que o seu filho merece.</h1>
+          <p class="hero-subtitle">Especialista em Gastroenterologia, Hepatologia e Nutrologia Pediátrica. Formação USP. Atendendo em Campinas.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="https://wa.me/5519989185871?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Bianca." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+            <a class="btn-outline" href="#sobre">Conheça mais</a>
+          </div>
+          <p class="hero-proof">Mais de 500 famílias atendidas em Campinas e região</p>
+        </div>
+        <div class="hero-visual">
+          <div class="doctor-photo-wrapper">
+            <img class="doctor-photo" src="./Imagens/unnamed.webp" alt="Dra. Bianca Furlan Fernandes — Pediatra e Gastropediatra em Campinas" width="480" height="560">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SOBRE
+  ============================================= -->
+  <section id="sobre" class="section-sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-visual">
+          <div class="sobre-gallery">
+            <div class="gallery-main">
+              <img src="./Imagens/consultorio.png" alt="Consultório da Dra. Bianca em Campinas" loading="lazy">
+            </div>
+            <div class="gallery-side">
+              <img src="./Imagens/Recepçao.png" alt="Recepção do consultório" loading="lazy">
+              <img src="./Imagens/espaço-kids.png" alt="Espaço kids" loading="lazy">
+              <img src="./Imagens/sala-de-atendimento.png" alt="Sala de atendimento" loading="lazy">
+            </div>
+          </div>
+          <div class="credencial-float">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2.21 2.686 4 6 4s6-1.79 6-4v-5"/></svg>
+            <div>
+              <strong>USP</strong>
+              <p>Residência Médica pela Universidade de São Paulo</p>
+            </div>
+          </div>
+        </div>
+        <div class="sobre-content">
+          <span class="eyebrow">Sobre a Dra. Bianca</span>
+          <h2 class="section-title">Formação de excelência, atendimento humanizado.</h2>
+          <p class="sobre-bio">A Dra. Bianca Furlan Fernandes é médica pediatra com residência pela Universidade de São Paulo (USP), especialista em Gastroenterologia, Hepatologia e Nutrologia Pediátrica.</p>
+          <p class="sobre-bio">Atua como médica assistente voluntária no Ambulatório de Gastroenterologia Pediátrica do Instituto da Criança do Hospital das Clínicas da USP — uma das referências mais importantes do Brasil na área.</p>
+          <ul class="credenciais-list">
+            <li class="credencial-item">
+              <span class="cred-icon">✓</span>
+              <span class="cred-text">Residência Médica pela Universidade de São Paulo (USP)</span>
+            </li>
+            <li class="credencial-item">
+              <span class="cred-icon">✓</span>
+              <span class="cred-text">Especialista em Gastroenterologia Pediátrica</span>
+            </li>
+            <li class="credencial-item">
+              <span class="cred-icon">✓</span>
+              <span class="cred-text">Especialista em Hepatologia Pediátrica</span>
+            </li>
+            <li class="credencial-item">
+              <span class="cred-icon">✓</span>
+              <span class="cred-text">Especialista em Nutrologia Pediátrica</span>
+            </li>
+            <li class="credencial-item">
+              <span class="cred-icon">✓</span>
+              <span class="cred-text">Título de Especialista em Pediatria — SBP</span>
+            </li>
+            <li class="credencial-item">
+              <span class="cred-icon">✓</span>
+              <span class="cred-text">Consultora do Sono Infantil Certificada</span>
+            </li>
+          </ul>
+          <div class="hospitais-section">
+            <h3>Hospitais de Atuação</h3>
+            <div class="hospital-tags">
+              <span class="hospital-tag">Hospital Vera Cruz</span>
+              <span class="hospital-tag">Casa de Saúde Campinas</span>
+              <span class="hospital-tag">São Camilo Vera Cruz · Indaiatuba</span>
+            </div>
+          </div>
+          <a class="btn-primary" href="https://wa.me/5519989185871?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Bianca." target="_blank" rel="noopener">Agendar Consulta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       ESPECIALIDADES
+  ============================================= -->
+  <section id="especialidades" class="section-especialidades">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Especialidades</span>
+        <h2 class="section-title">O que a Dra. Bianca trata</h2>
+        <p class="section-subtitle">Atendimento completo em pediatria e subespecialidades para cuidar da saúde do seu filho em todas as fases.</p>
+      </div>
+      <div class="especialidades-grid">
+        <article class="card-especialidade">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.375a4.125 4.125 0 1 1 8.25 0v3.375m-8.25-3.375a4.125 4.125 0 0 0-4.125 4.125v6.375a3.75 3.75 0 0 0 7.5 0V6.75a4.125 4.125 0 0 0-4.125-4.125"/><path d="M8.625 10.5a8.375 8.375 0 0 0 8.375 8.375h1.5a3 3 0 0 0 0-6h-1.5"/><circle cx="18.375" cy="13.125" r="1.125" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3 class="card-title">Pediatria Geral</h3>
+          <p class="card-desc">Consultas de rotina, acompanhamento do crescimento e desenvolvimento, vacinação e saúde preventiva para bebês, crianças e adolescentes.</p>
+          <span class="card-tag">Da infância à adolescência</span>
+        </article>
+        <article class="card-especialidade">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="card-title">Gastroenterologia Pediátrica</h3>
+          <p class="card-desc">Diagnóstico e tratamento especializado de refluxo, prisão de ventre, dores abdominais e distúrbios do sistema digestivo em crianças.</p>
+          <span class="card-tag">Especialidade principal</span>
+        </article>
+        <article class="card-especialidade">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L4 6v6c0 5.523 3.582 10.373 8 11 4.418-.627 8-5.477 8-11V6L12 2z"/><path d="M12 8v8M8 12h8"/></svg>
+          </div>
+          <h3 class="card-title">Hepatologia Pediátrica</h3>
+          <p class="card-desc">Avaliação e acompanhamento de doenças do fígado em crianças, incluindo hepatites, esteatose e alterações nas enzimas hepáticas.</p>
+          <span class="card-tag">Alta complexidade</span>
+        </article>
+        <article class="card-especialidade">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8C8 10 5.9 16.17 3.82 22c3.84-2.23 8.38-3.19 12.52-2.34A9 9 0 0 0 17 8z"/><path d="M2 22l5-5"/></svg>
+          </div>
+          <h3 class="card-title">Nutrologia Pediátrica</h3>
+          <p class="card-desc">Avaliação nutricional completa, orientação sobre alimentação saudável, dificuldades alimentares e acompanhamento do ganho de peso.</p>
+          <span class="card-tag">Nutrição infantil</span>
+        </article>
+        <article class="card-especialidade">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </div>
+          <h3 class="card-title">Consultoria do Sono</h3>
+          <p class="card-desc">Orientação especializada para bebês e crianças com dificuldades de sono. Abordagem gentil, individualizada e baseada em evidências.</p>
+          <span class="card-tag">Sono infantil</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       QUEIXAS
+  ============================================= -->
+  <section id="queixas" class="section-queixas">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Principais Queixas</span>
+        <h2 class="section-title">Seu filho está com algum desses problemas?</h2>
+        <p class="section-subtitle">A Dra. Bianca tem experiência no diagnóstico e tratamento das principais queixas pediátricas do dia a dia.</p>
+      </div>
+      <div class="queixas-grid">
+        <div class="queixa-item">
+          <span class="queixa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 14l4 4 4-4"/></svg></span>
+          <span class="queixa-label">Prisão de ventre</span>
+        </div>
+        <div class="queixa-item">
+          <span class="queixa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+          <span class="queixa-label">Dor abdominal recorrente</span>
+        </div>
+        <div class="queixa-item">
+          <span class="queixa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span>
+          <span class="queixa-label">Refluxo e regurgitação</span>
+        </div>
+        <div class="queixa-item">
+          <span class="queixa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M15 9l-6 6M9 9l6 6"/></svg></span>
+          <span class="queixa-label">Recusa alimentar</span>
+        </div>
+        <div class="queixa-item">
+          <span class="queixa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+          <span class="queixa-label">Dificuldade no ganho de peso</span>
+        </div>
+        <div class="queixa-item">
+          <span class="queixa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+          <span class="queixa-label">Alterações do sono infantil</span>
+        </div>
+        <div class="queixa-item">
+          <span class="queixa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></span>
+          <span class="queixa-label">Diarreia e distúrbios intestinais</span>
+        </div>
+        <div class="queixa-item">
+          <span class="queixa-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M9 3v8l-4 9h14l-4-9V3M6 15h12"/></svg></span>
+          <span class="queixa-label">Alterações nas enzimas do fígado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CONSULTA
+  ============================================= -->
+  <section id="consulta" class="section-consulta">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Como funciona</span>
+        <h2 class="section-title">O caminho até o cuidado do seu filho</h2>
+        <p class="section-subtitle">Do agendamento ao retorno, cada etapa é pensada para oferecer segurança e acolhimento.</p>
+      </div>
+      <div class="steps-flow">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3>Agendamento</h3>
+            <p>Entre em contato pelo WhatsApp para escolher o melhor horário. O atendimento é ágil e sem burocracia.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3>Primeira Consulta</h3>
+            <p>A Dra. Bianca realiza uma escuta cuidadosa e completa do histórico clínico e das queixas do seu filho.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3>Avaliação e Diagnóstico</h3>
+            <p>Exame clínico detalhado com orientações claras e, quando necessário, solicitação de exames complementares.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <h3>Acompanhamento</h3>
+            <p>Retornos planejados e acompanhamento personalizado conforme a necessidade de cada criança e família.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       DIFERENCIAIS
+  ============================================= -->
+  <section id="diferenciais" class="section-diferenciais">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Diferenciais</span>
+        <h2 class="section-title">Por que as famílias escolhem a Dra. Bianca</h2>
+      </div>
+      <div class="diferenciais-grid">
+        <article class="card-diferencial">
+          <div class="dif-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2.21 2.686 4 6 4s6-1.79 6-4v-5"/></svg>
+          </div>
+          <h3>Formação USP</h3>
+          <p>Residência médica e especialização em subespecialidades pela Universidade de São Paulo — referência nacional.</p>
+        </article>
+        <article class="card-diferencial">
+          <div class="dif-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>5.0 no Google</h3>
+          <p>543 avaliações reais de famílias que confiam no atendimento cuidadoso e na expertise da Dra. Bianca.</p>
+        </article>
+        <article class="card-diferencial">
+          <div class="dif-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 8v8M8 12h8"/></svg>
+          </div>
+          <h3>Atuação Hospitalar</h3>
+          <p>Médica assistente em três hospitais de referência — Hospital Vera Cruz, Casa de Saúde Campinas e São Camilo Vera Cruz.</p>
+        </article>
+        <article class="card-diferencial">
+          <div class="dif-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Atendimento Humanizado</h3>
+          <p>Consultas com escuta ativa, tempo adequado e linguagem acessível — para que os pais saiam com clareza e tranquilidade.</p>
+        </article>
+        <article class="card-diferencial">
+          <div class="dif-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </div>
+          <h3>Consultoria do Sono</h3>
+          <p>Especialista certificada em sono infantil com abordagem gentil, individualizada e baseada em evidências científicas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       AVALIACOES
+  ============================================= -->
+  <section id="avaliacoes" class="section-avaliacoes">
+    <div class="container">
+      <div class="avaliacoes-top">
+        <div class="rating-overview">
+          <span class="rating-score">5.0</span>
+          <div>
+            <div class="rating-stars">★★★★★</div>
+            <p class="rating-label">543 avaliações · Google</p>
+          </div>
+        </div>
+        <div class="google-badge">
+          <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span>
+        </div>
+      </div>
+      <p class="avaliacoes-intro">O que as famílias falam sobre a Dra. Bianca</p>
+      <div class="testimonials-grid">
+        <div class="testimonial-item">
+          <img src="./depoimentos/image 47.jpg" alt="Avaliação Google — Dra. Bianca Furlan Fernandes" loading="lazy">
+        </div>
+        <div class="testimonial-item">
+          <img src="./depoimentos/image 48.jpg" alt="Avaliação Google — Dra. Bianca Furlan Fernandes" loading="lazy">
+        </div>
+        <div class="testimonial-item">
+          <img src="./depoimentos/image 49.jpg" alt="Avaliação Google — Dra. Bianca Furlan Fernandes" loading="lazy">
+        </div>
+        <div class="testimonial-item">
+          <img src="./depoimentos/image 50.jpg" alt="Avaliação Google — Dra. Bianca Furlan Fernandes" loading="lazy">
+        </div>
+        <div class="testimonial-item">
+          <img src="./depoimentos/image 51.jpg" alt="Avaliação Google — Dra. Bianca Furlan Fernandes" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FAQ
+  ============================================= -->
+  <section id="faq" class="section-faq">
+    <div class="container">
+      <div class="faq-wrap">
+        <div class="faq-intro">
+          <h2 class="section-title">Perguntas frequentes</h2>
+          <p>Respostas para as dúvidas mais comuns das famílias.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>A Dra. Bianca atende planos de saúde?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              <p>O consultório trabalha com atendimento particular. Entre em contato pelo WhatsApp para verificar as formas de pagamento e parcelamentos disponíveis.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>A partir de qual idade a Dra. Bianca atende?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              <p>A Dra. Bianca atende desde recém-nascidos até adolescentes, acompanhando o desenvolvimento em todas as fases da infância.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Como posso agendar uma consulta?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              <p>O agendamento é feito pelo WhatsApp (19) 98918-5871. Rápido, simples e sem filas.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>O que é a Consultoria do Sono?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              <p>É um serviço especializado para famílias com bebês e crianças com dificuldades de sono. A Dra. Bianca oferece um plano gentil e individualizado, sem métodos de choro controlado.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Onde fica o consultório?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Edifício Design — Av. Orosimbo Maia, 360, 14º Andar, Vila Itapura, Campinas-SP. Fácil acesso, próximo ao centro.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>A Dra. Bianca atende urgências?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Para urgências e emergências, a Dra. Bianca atende no Hospital Vera Cruz e na Casa de Saúde Campinas. Entre em contato para orientação.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CTA FINAL
+  ============================================= -->
+  <section id="cta" class="section-cta">
+    <div class="cta-box">
+      <div class="container">
+        <h2 class="cta-title">Cuide da saúde do seu filho com quem entende.</h2>
+        <p class="cta-sub">Agende uma consulta com a Dra. Bianca Furlan Fernandes e tenha o suporte especializado que sua família merece.</p>
+        <a class="btn-cta" href="https://wa.me/5519989185871?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Bianca." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+        <div class="cta-details">
+          <span class="cta-address">📍 Av. Orosimbo Maia, 360, 14º Andar — Campinas-SP</span>
+          <span class="cta-phone">📞 (19) 98918-5871</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <p class="footer-logo">Dra. Bianca Furlan Fernandes</p>
+          <p>Pediatra · Gastropediatra</p>
+          <p>CRM-SP</p>
+        </div>
+        <div class="footer-col">
+          <h4>Endereço</h4>
+          <address>
+            <p>Av. Orosimbo Maia, 360</p>
+            <p>14º Andar — Edifício Design</p>
+            <p>Vila Itapura, Campinas-SP</p>
+            <p>CEP: 13010-211</p>
+            <p style="margin-top: 8px;">
+              <a href="tel:+5519989185871">(19) 98918-5871</a>
+            </p>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#especialidades">Especialidades</a></li>
+            <li><a href="#consulta">Consulta</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Dra. Bianca Furlan Fernandes. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =============================================
+       FLOATING WHATSAPP
+  ============================================= -->
+  <div class="btn-whatsapp-float">
+    <a href="https://wa.me/5519989185871?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Bianca." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>Agendar</span>
+    </a>
+  </div>
+
+  <script src="./main.js" defer></script>
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mobileNav = document.getElementById('mobileNav');
+
+    if (menuToggle && mobileNav) {
+      menuToggle.addEventListener('click', function () {
+        const isOpen = mobileNav.classList.toggle('open');
+        this.setAttribute('aria-expanded', isOpen);
+      });
+
+      // Close mobile nav when a link is clicked
+      mobileNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileNav.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const item = this.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item.open').forEach(function (openItem) {
+          openItem.classList.remove('open');
+          openItem.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        });
+
+        // Open clicked if it was closed
+        if (!isOpen) {
+          item.classList.add('open');
+          this.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Smooth scroll for older browsers
+    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Header scroll effect
+    const siteHeader = document.querySelector('.site-header');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 60) {
+        siteHeader.style.boxShadow = '0 4px 16px rgba(30,41,59,0.10)';
+      } else {
+        siteHeader.style.boxShadow = '0 1px 4px rgba(30,41,59,0.06)';
+      }
+    });
+  </script>
+</body>
+</html>
